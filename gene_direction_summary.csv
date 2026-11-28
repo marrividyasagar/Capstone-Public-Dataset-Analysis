@@ -1,0 +1,19 @@
+Gene Symbol,Gene_Title,Probe_Count,Direction,Probe_IDs
+BIVM,Full length insert cDNA clone YB21E09,1,Higher in diabetes,Hs.288809.1.A1_3p_x_at
+CHD5,chromodomain helicase DNA binding protein 5,1,Lower in diabetes,Hs.158291.1.S1_3p_a_at
+CPNE6,copine VI (neuronal),1,Lower in diabetes,g4520343_3p_a_at
+CXCR5,chemokine (C-X-C motif) receptor 5,1,Higher in diabetes,Hs.113916.2.S1_3p_a_at
+EFHD2,"EF-hand domain family, member D2",1,Higher in diabetes,Hs.301342.0.S1_3p_at
+FXYD3,FXYD domain containing ion transport regulator 3,1,Higher in diabetes,g13528881_3p_a_at
+GALNT14,UDP-N-acetyl-alpha-D-galactosamine:polypeptide N-acetylgalactosaminyltransferase 14 (GalNAc-T14),1,Lower in diabetes,g13375743_3p_at
+LOC440456,"CDNA FLJ40381 fis, clone TESTI2035688",1,Lower in diabetes,Hs.134272.0.A1_3p_at
+MDFIC,MyoD family inhibitor domain containing,2,Higher in diabetes,Hs2.434366.1.S1_3p_at; g3426297_3p_s_at
+PCOLCE2,procollagen C-endopeptidase enhancer 2,1,Higher in diabetes,g7019482_3p_s_at
+PPP2CB,"protein phosphatase 2 (formerly 2A), catalytic subunit, beta isoform",1,Lower in diabetes,g4758951_3p_a_at
+RIG,regulated in glioma,1,Higher in diabetes,g5454007_3p_at
+RRAGD,Ras-related GTP binding D,1,Lower in diabetes,Hs.238679.0.S2_3p_a_at
+SDC2,syndecan 2,1,Higher in diabetes,Hs.1501.0.S1_3p_at
+SLC2A2,"solute carrier family 2 (facilitated glucose transporter), member 2",1,Lower in diabetes,g4557850_3p_at
+SOCS3,suppressor of cytokine signaling 3,1,Higher in diabetes,g4507234_3p_a_at
+ZKSCAN3,zinc finger with KRAB and SCAN domains 3,1,Lower in diabetes,Hs2.407086.1.S1_3p_at
+ZNF688,zinc finger protein 688,1,Higher in diabetes,Hs.301463.1.S2_3p_at

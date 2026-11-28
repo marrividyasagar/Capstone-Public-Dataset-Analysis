@@ -1,0 +1,11 @@
+Metric,Value
+Number_of_probes,61295.0
+Number_of_samples,20.0
+Control_samples,10.0
+Diabetes_samples,10.0
+Missing_values,0.0
+Duplicate_probe_IDs,0.0
+Negative_values,606.0
+Zero_values,7.0
+Minimum_expression,-51332552.0
+Maximum_expression,2683598592.0
